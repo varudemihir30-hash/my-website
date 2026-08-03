@@ -38,8 +38,7 @@ export const SERVICES = [
       "As-Built Drawings",
       "CAD Conversion",
     ],
-    image:
-      "https://images.unsplash.com/photo-1486325212027-8081e485255e?w=800&q=80",
+    image: "/arch-services.png",
   },
   {
     id: "structural",
@@ -236,7 +235,7 @@ export const PORTFOLIO_ITEMS = [
     title: "Commercial Complex, Dubai",
     category: "Architectural",
     description: "Full architectural CAD drafting for a 42-storey mixed-use tower.",
-    image: "https://images.unsplash.com/photo-1486325212027-8081e485255e?w=800&q=80",
+    image: "/arch-services.png",
     tags: ["AutoCAD", "Revit", "BIM"],
   },
   {

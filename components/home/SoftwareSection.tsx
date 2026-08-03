@@ -19,20 +19,20 @@ const SOFTWARE_LIST = [
 
 export default function SoftwareSection() {
   return (
-    <section className="section-padding bg-[#0a0a0a] overflow-hidden">
+    <section className="section-padding bg-[#ffffff] overflow-hidden">
       <div className="container-main">
         <ScrollReveal className="text-center mb-14">
           <SectionLabel className="justify-center">
             Software Expertise
           </SectionLabel>
-          <h2 className="heading-section text-[#f5f5f0]">
+          <h2 className="heading-section text-[#222222]">
             Every Tool. Every Standard.
           </h2>
         </ScrollReveal>
       </div>
 
       {/* Scrolling ticker */}
-      <div className="relative py-6 border-y border-[#1a1a1a] overflow-hidden">
+      <div className="relative py-6 border-y border-[#e8e8e8] overflow-hidden">
         <motion.div
           className="flex gap-12 whitespace-nowrap"
           animate={{ x: ["0%", "-50%"] }}
@@ -47,8 +47,8 @@ export default function SoftwareSection() {
               key={`${sw}-${i}`}
               className="flex items-center gap-4 shrink-0"
             >
-              <span className="text-[#c9a96e] text-lg font-medium">&mdash;</span>
-              <span className="text-[#555555] hover:text-[#888888] text-sm font-medium tracking-wider uppercase transition-colors duration-300 cursor-default">
+              <span className="text-[#222222] text-lg font-medium">&mdash;</span>
+              <span className="text-[#555555] hover:text-[#222222] text-sm font-medium tracking-wider uppercase transition-colors duration-300 cursor-default">
                 {sw}
               </span>
             </div>
@@ -58,7 +58,7 @@ export default function SoftwareSection() {
 
       {/* Bottom content */}
       <div className="container-main mt-14">
-        <div className="grid grid-cols-2 tablet:grid-cols-4 gap-px bg-[#1a1a1a]">
+        <div className="grid grid-cols-2 tablet:grid-cols-4 gap-px bg-[#e8e8e8]">
           {[
             { label: "DWG Files", desc: "AutoCAD native" },
             { label: "RVT Files", desc: "Revit native" },
@@ -67,9 +67,9 @@ export default function SoftwareSection() {
           ].map((item) => (
             <div
               key={item.label}
-              className="bg-[#0a0a0a] p-6 text-center group hover:bg-[#111111] transition-colors duration-300"
+              className="bg-[#ffffff] p-6 text-center group hover:bg-[#f0f0f0] transition-colors duration-300"
             >
-              <p className="text-[#f5f5f0] font-semibold text-lg mb-1 group-hover:text-[#c9a96e] transition-colors duration-300">
+              <p className="text-[#222222] font-semibold text-lg mb-1 group-hover:text-[#222222] transition-colors duration-300">
                 {item.label}
               </p>
               <p className="text-[#555555] text-xs tracking-wide">{item.desc}</p>

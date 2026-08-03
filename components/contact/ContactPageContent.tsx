@@ -49,7 +49,7 @@ export default function ContactPageContent() {
   return (
     <>
       {/* Hero */}
-      <section className="relative pt-40 pb-0 tablet:pt-48 bg-[#0a0a0a] overflow-hidden">
+      <section className="relative pt-40 pb-0 tablet:pt-48 bg-[#ffffff] overflow-hidden">
         <div className="absolute inset-0 opacity-[0.03]">
           <div
             className="w-full h-full"
@@ -71,7 +71,7 @@ export default function ContactPageContent() {
             priority
             sizes="100vw"
           />
-          <div className="absolute inset-0 bg-gradient-to-b from-[#0a0a0a]/60 to-[#0a0a0a]" />
+          <div className="absolute inset-0 bg-gradient-to-b from-[#ffffff]/60 to-[#ffffff]" />
           <div className="container-main relative z-10 h-full flex items-center">
             <motion.div
               initial={{ opacity: 0, y: 30 }}
@@ -80,12 +80,12 @@ export default function ContactPageContent() {
             >
               <SectionLabel>Get In Touch</SectionLabel>
               <h1
-                className="text-[#f5f5f0] font-semibold leading-[0.93] tracking-tight"
+                className="text-[#222222] font-semibold leading-[0.93] tracking-tight"
                 style={{ fontSize: "clamp(2.5rem, 4vw + 1rem, 6rem)" }}
               >
                 Let&apos;s Build
                 <br />
-                <span className="text-[#c9a96e]">Something Great</span>
+                <span className="text-[#222222]">Something Great</span>
               </h1>
             </motion.div>
           </div>
@@ -93,13 +93,13 @@ export default function ContactPageContent() {
       </section>
 
       {/* Contact Section */}
-      <section className="section-padding bg-[#0a0a0a]">
+      <section className="section-padding bg-[#ffffff]">
         <div className="container-main">
           <div className="grid grid-cols-1 desktop:grid-cols-5 gap-12 desktop:gap-20">
             {/* Left: Info */}
             <div className="desktop:col-span-2">
               <ScrollReveal>
-                <p className="body-large text-[#888888] mb-10 leading-relaxed">
+                <p className="body-large text-[#222222] mb-10 leading-relaxed">
                   Share your project requirements with us. We&apos;ll review
                   your drawings and scope, then provide a detailed quote within
                   24 hours.
@@ -107,8 +107,8 @@ export default function ContactPageContent() {
 
                 <div className="space-y-6 mb-10">
                   <div className="flex items-start gap-4">
-                    <div className="w-10 h-10 border border-[#c9a96e]/30 flex items-center justify-center shrink-0">
-                      <Mail size={16} className="text-[#c9a96e]" />
+                    <div className="w-10 h-10 border border-[#0F3D91]/30 flex items-center justify-center shrink-0">
+                      <Mail size={16} className="text-[#222222]" />
                     </div>
                     <div>
                       <p className="text-xs text-[#555555] tracking-wider uppercase mb-1">
@@ -116,7 +116,7 @@ export default function ContactPageContent() {
                       </p>
                       <a
                         href={`mailto:${COMPANY.email}`}
-                        className="text-[#aaaaaa] hover:text-[#c9a96e] transition-colors duration-300 text-sm"
+                        className="text-[#0a2d6e] hover:text-[#222222] transition-colors duration-300 text-sm"
                       >
                         {COMPANY.email}
                       </a>
@@ -124,8 +124,8 @@ export default function ContactPageContent() {
                   </div>
 
                   <div className="flex items-start gap-4">
-                    <div className="w-10 h-10 border border-[#c9a96e]/30 flex items-center justify-center shrink-0">
-                      <Phone size={16} className="text-[#c9a96e]" />
+                    <div className="w-10 h-10 border border-[#0F3D91]/30 flex items-center justify-center shrink-0">
+                      <Phone size={16} className="text-[#222222]" />
                     </div>
                     <div>
                       <p className="text-xs text-[#555555] tracking-wider uppercase mb-1">
@@ -133,7 +133,7 @@ export default function ContactPageContent() {
                       </p>
                       <a
                         href={`tel:${COMPANY.phone}`}
-                        className="text-[#aaaaaa] hover:text-[#c9a96e] transition-colors duration-300 text-sm"
+                        className="text-[#0a2d6e] hover:text-[#222222] transition-colors duration-300 text-sm"
                       >
                         {COMPANY.phone}
                       </a>
@@ -141,21 +141,21 @@ export default function ContactPageContent() {
                   </div>
 
                   <div className="flex items-start gap-4">
-                    <div className="w-10 h-10 border border-[#c9a96e]/30 flex items-center justify-center shrink-0">
-                      <Clock size={16} className="text-[#c9a96e]" />
+                    <div className="w-10 h-10 border border-[#0F3D91]/30 flex items-center justify-center shrink-0">
+                      <Clock size={16} className="text-[#222222]" />
                     </div>
                     <div>
                       <p className="text-xs text-[#555555] tracking-wider uppercase mb-1">
                         Response Time
                       </p>
-                      <p className="text-[#aaaaaa] text-sm">
+                      <p className="text-[#0a2d6e] text-sm">
                         Within 24 hours, Mon–Sat
                       </p>
                     </div>
                   </div>
                 </div>
 
-                <div className="border border-[#1a1a1a] p-6">
+                <div className="border border-[#e8e8e8] p-6">
                   <p className="text-xs text-[#555555] tracking-[0.15em] uppercase mb-4">
                     What Happens Next
                   </p>
@@ -167,10 +167,10 @@ export default function ContactPageContent() {
                       "Project kickoff within days",
                     ].map((step, i) => (
                       <div key={step} className="flex items-start gap-3">
-                        <span className="text-[#c9a96e] text-xs font-medium mt-0.5 shrink-0">
+                        <span className="text-[#222222] text-xs font-medium mt-0.5 shrink-0">
                           0{i + 1}
                         </span>
-                        <p className="text-[#888888] text-sm">{step}</p>
+                        <p className="text-[#222222] text-sm">{step}</p>
                       </div>
                     ))}
                   </div>
@@ -187,17 +187,17 @@ export default function ContactPageContent() {
                       key="success"
                       initial={{ opacity: 0, scale: 0.95 }}
                       animate={{ opacity: 1, scale: 1 }}
-                      className="flex flex-col items-center justify-center text-center py-20 border border-[#1a1a1a]"
+                      className="flex flex-col items-center justify-center text-center py-20 border border-[#e8e8e8]"
                     >
                       <CheckCircle
                         size={48}
-                        className="text-[#c9a96e] mb-6"
+                        className="text-[#222222] mb-6"
                         strokeWidth={1}
                       />
-                      <h3 className="text-[#f5f5f0] font-semibold text-2xl mb-3">
+                      <h3 className="text-[#222222] font-semibold text-2xl mb-3">
                         Message Received!
                       </h3>
-                      <p className="text-[#888888] max-w-sm leading-relaxed">
+                      <p className="text-[#222222] max-w-sm leading-relaxed">
                         Thank you for reaching out. Our team will review your
                         requirements and get back to you within 24 hours.
                       </p>
@@ -220,7 +220,7 @@ export default function ContactPageContent() {
                             value={formState.name}
                             onChange={handleChange}
                             placeholder="John Smith"
-                            className="w-full bg-[#111111] border border-[#222222] text-[#f5f5f0] px-4 py-3.5 text-sm placeholder:text-[#444444] focus:outline-none focus:border-[#c9a96e] transition-colors duration-300"
+                            className="w-full bg-[#f0f0f0] border border-[#d0dff5] text-[#222222] px-4 py-3.5 text-sm placeholder:text-[#444444] focus:outline-none focus:border-[#0F3D91] transition-colors duration-300"
                           />
                         </div>
                         <div>
@@ -234,7 +234,7 @@ export default function ContactPageContent() {
                             value={formState.email}
                             onChange={handleChange}
                             placeholder="john@company.com"
-                            className="w-full bg-[#111111] border border-[#222222] text-[#f5f5f0] px-4 py-3.5 text-sm placeholder:text-[#444444] focus:outline-none focus:border-[#c9a96e] transition-colors duration-300"
+                            className="w-full bg-[#f0f0f0] border border-[#d0dff5] text-[#222222] px-4 py-3.5 text-sm placeholder:text-[#444444] focus:outline-none focus:border-[#0F3D91] transition-colors duration-300"
                           />
                         </div>
                       </div>
@@ -249,7 +249,7 @@ export default function ContactPageContent() {
                           value={formState.company}
                           onChange={handleChange}
                           placeholder="Your Architecture / Engineering Firm"
-                          className="w-full bg-[#111111] border border-[#222222] text-[#f5f5f0] px-4 py-3.5 text-sm placeholder:text-[#444444] focus:outline-none focus:border-[#c9a96e] transition-colors duration-300"
+                          className="w-full bg-[#f0f0f0] border border-[#d0dff5] text-[#222222] px-4 py-3.5 text-sm placeholder:text-[#444444] focus:outline-none focus:border-[#0F3D91] transition-colors duration-300"
                         />
                       </div>
 
@@ -263,7 +263,7 @@ export default function ContactPageContent() {
                             required
                             value={formState.service}
                             onChange={handleChange}
-                            className="w-full bg-[#111111] border border-[#222222] text-[#f5f5f0] px-4 py-3.5 text-sm appearance-none focus:outline-none focus:border-[#c9a96e] transition-colors duration-300 cursor-pointer"
+                            className="w-full bg-[#f0f0f0] border border-[#d0dff5] text-[#222222] px-4 py-3.5 text-sm appearance-none focus:outline-none focus:border-[#0F3D91] transition-colors duration-300 cursor-pointer"
                           >
                             <option value="" className="text-[#444444]">
                               Select a service
@@ -303,14 +303,14 @@ export default function ContactPageContent() {
                           onChange={handleChange}
                           rows={6}
                           placeholder="Tell us about your project — scope, timeline, software preferences, file formats needed..."
-                          className="w-full bg-[#111111] border border-[#222222] text-[#f5f5f0] px-4 py-3.5 text-sm placeholder:text-[#444444] focus:outline-none focus:border-[#c9a96e] transition-colors duration-300 resize-none"
+                          className="w-full bg-[#f0f0f0] border border-[#d0dff5] text-[#222222] px-4 py-3.5 text-sm placeholder:text-[#444444] focus:outline-none focus:border-[#0F3D91] transition-colors duration-300 resize-none"
                         />
                       </div>
 
                       <motion.button
                         type="submit"
                         disabled={loading}
-                        className="w-full flex items-center justify-center gap-3 py-4 bg-[#c9a96e] text-[#0a0a0a] font-semibold text-sm tracking-wide hover:bg-[#e8d5a3] transition-colors duration-300 disabled:opacity-70 group"
+                        className="w-full flex items-center justify-center gap-3 py-4 bg-[#FF7A00] text-[#ffffff] font-semibold text-sm tracking-wide hover:bg-[#e06900] transition-colors duration-300 disabled:opacity-70 group"
                         whileHover={{ scale: 1.01 }}
                         whileTap={{ scale: 0.99 }}
                       >

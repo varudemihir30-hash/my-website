@@ -12,20 +12,20 @@ export default function PortfolioPreview() {
   const featured = PORTFOLIO_ITEMS.slice(0, 4);
 
   return (
-    <section className="section-padding bg-[#0d0d0d]">
+    <section className="section-padding bg-[#ffffff]">
       <div className="container-main">
         {/* Header */}
         <div className="flex flex-col tablet:flex-row items-start tablet:items-end justify-between mb-12 tablet:mb-16 gap-6">
           <ScrollReveal>
             <SectionLabel>Our Work</SectionLabel>
-            <h2 className="heading-section text-[#f5f5f0]">
+            <h2 className="heading-section text-[#222222]">
               Projects That<br />Define Excellence
             </h2>
           </ScrollReveal>
           <ScrollReveal delay={0.2}>
             <Link
               href="/portfolio"
-              className="inline-flex items-center gap-2 text-sm text-[#c9a96e] hover:text-[#e8d5a3] font-medium transition-colors duration-300 group pb-1 border-b border-[#c9a96e]/30 hover:border-[#c9a96e]"
+              className="inline-flex items-center gap-2 text-sm text-[#222222] hover:text-[#e8d5a3] font-medium transition-colors duration-300 group pb-1 border-b border-[#0F3D91]/30 hover:border-[#0F3D91]"
             >
               View All Projects
               <ArrowUpRight
@@ -47,7 +47,7 @@ export default function PortfolioPreview() {
               >
                 <Link href={`/portfolio/${item.id}`} className="block">
                   <div
-                    className={`relative overflow-hidden bg-[#111111] ${
+                    className={`relative overflow-hidden bg-[#f0f0f0] ${
                       i === 0 ? "aspect-[4/3]" : "aspect-[4/3]"
                     }`}
                   >
@@ -65,7 +65,7 @@ export default function PortfolioPreview() {
                       {item.tags.slice(0, 2).map((tag) => (
                         <span
                           key={tag}
-                          className="px-2.5 py-1 bg-black/60 backdrop-blur-sm border border-white/10 text-[10px] text-[#aaaaaa] font-medium tracking-wide"
+                          className="px-2.5 py-1 bg-black/60 backdrop-blur-sm border border-white/10 text-[10px] text-[#0a2d6e] font-medium tracking-wide"
                         >
                           {tag}
                         </span>
@@ -73,19 +73,19 @@ export default function PortfolioPreview() {
                     </div>
 
                     {/* Arrow icon */}
-                    <div className="absolute top-4 right-4 w-9 h-9 bg-[#c9a96e] text-[#0a0a0a] flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-300 -translate-y-2 group-hover:translate-y-0">
+                    <div className="absolute top-4 right-4 w-9 h-9 bg-[#FF7A00] text-[#ffffff] flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-300 -translate-y-2 group-hover:translate-y-0">
                       <ArrowUpRight size={16} />
                     </div>
 
                     {/* Bottom content */}
                     <div className="absolute bottom-0 left-0 right-0 p-5">
-                      <span className="text-[#c9a96e] text-xs tracking-[0.15em] uppercase font-medium">
+                      <span className="text-[#222222] text-xs tracking-[0.15em] uppercase font-medium">
                         {item.category}
                       </span>
-                      <h3 className="text-[#f5f5f0] font-semibold text-lg mt-1 group-hover:text-white transition-colors duration-300">
+                      <h3 className="text-[#222222] font-semibold text-lg mt-1 group-hover:text-white transition-colors duration-300">
                         {item.title}
                       </h3>
-                      <p className="text-[#888888] text-sm mt-1 line-clamp-2 max-h-0 group-hover:max-h-12 overflow-hidden transition-all duration-500">
+                      <p className="text-[#222222] text-sm mt-1 line-clamp-2 max-h-0 group-hover:max-h-12 overflow-hidden transition-all duration-500">
                         {item.description}
                       </p>
                     </div>

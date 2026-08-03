@@ -7,17 +7,17 @@ import SectionLabel from "@/components/ui/SectionLabel";
 
 export default function WhyUsSection() {
   return (
-    <section className="section-padding bg-[#0d0d0d]">
+    <section className="section-padding bg-[#ffffff]">
       <div className="container-main">
         <div className="flex flex-col desktop:flex-row gap-14 desktop:gap-20">
           {/* Left: Heading */}
           <div className="desktop:w-2/5">
             <ScrollReveal>
               <SectionLabel>Why Choose Us</SectionLabel>
-              <h2 className="heading-section text-[#f5f5f0] mb-6 text-balance">
+              <h2 className="heading-section text-[#222222] mb-6 text-balance">
                 Engineered for Your Success
               </h2>
-              <p className="body-large text-[#888888] max-w-sm">
+              <p className="body-large text-[#222222] max-w-sm">
                 We combine technical excellence with operational efficiency to
                 deliver results that transform your business.
               </p>
@@ -26,7 +26,7 @@ export default function WhyUsSection() {
             {/* Large decorative text */}
             <ScrollReveal delay={0.2} className="mt-16 hidden desktop:block">
               <div
-                className="font-semibold text-[#1a1a1a] leading-none select-none"
+                className="font-semibold text-[#e8e8e8] leading-none select-none"
                 style={{ fontSize: "clamp(6rem, 10vw, 12rem)" }}
               >
                 60%
@@ -43,17 +43,17 @@ export default function WhyUsSection() {
               {VALUE_PROPS.map((prop, i) => (
                 <ScrollReveal key={prop.number} delay={i * 0.08}>
                   <motion.div
-                    className="group p-6 border border-[#1a1a1a] hover:border-[#c9a96e]/30 transition-all duration-500 hover:bg-[#111111]"
+                    className="group p-6 border border-[#e8e8e8] hover:border-[#0F3D91]/30 transition-all duration-500 hover:bg-[#f0f0f0]"
                     whileHover={{ y: -2 }}
                     transition={{ duration: 0.3 }}
                   >
-                    <span className="block text-3xl font-semibold text-[#1e1e1e] group-hover:text-[#c9a96e]/20 transition-colors duration-500 mb-4 leading-none">
+                    <span className="block text-3xl font-semibold text-[#1e1e1e] group-hover:text-[#222222]/20 transition-colors duration-500 mb-4 leading-none">
                       {prop.number}
                     </span>
-                    <h3 className="text-[#f5f5f0] font-semibold text-base mb-3 group-hover:text-[#c9a96e] transition-colors duration-300">
+                    <h3 className="text-[#222222] font-semibold text-base mb-3 group-hover:text-[#222222] transition-colors duration-300">
                       {prop.title}
                     </h3>
-                    <p className="text-[#888888] text-sm leading-relaxed">
+                    <p className="text-[#222222] text-sm leading-relaxed">
                       {prop.description}
                     </p>
                   </motion.div>

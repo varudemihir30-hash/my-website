@@ -13,17 +13,17 @@ export default function ServicesSection() {
   const [activeService, setActiveService] = useState(0);
 
   return (
-    <section className="section-padding bg-[#0a0a0a]">
+    <section className="section-padding bg-[#ffffff]">
       <div className="container-main">
         <div className="flex flex-col desktop:flex-row gap-14 desktop:gap-20">
           {/* Left: Service List */}
           <div className="desktop:w-1/2">
             <ScrollReveal>
               <SectionLabel>What We Do</SectionLabel>
-              <h2 className="heading-section text-[#f5f5f0] mb-8 text-balance">
+              <h2 className="heading-section text-[#222222] mb-8 text-balance">
                 Comprehensive CAD & Engineering Solutions
               </h2>
-              <p className="body-large text-[#888888] mb-12 max-w-lg">
+              <p className="body-large text-[#222222] mb-12 max-w-lg">
                 From architectural drafting to advanced BIM coordination, we
                 deliver precision-engineered deliverables that meet the highest
                 industry standards.
@@ -34,8 +34,8 @@ export default function ServicesSection() {
               {SERVICES.map((service, i) => (
                 <ScrollReveal key={service.id} delay={i * 0.07}>
                   <button
-                    className={`w-full text-left py-5 border-b border-[#1a1a1a] group transition-all duration-300 ${
-                      activeService === i ? "border-[#c9a96e]" : "hover:border-[#333333]"
+                    className={`w-full text-left py-5 border-b border-[#e8e8e8] group transition-all duration-300 ${
+                      activeService === i ? "border-[#0F3D91]" : "hover:border-[#b8cef0]"
                     }`}
                     onMouseEnter={() => setActiveService(i)}
                     onClick={() => setActiveService(i)}
@@ -44,7 +44,7 @@ export default function ServicesSection() {
                       <div className="flex items-center gap-4">
                         <span
                           className={`text-xs font-medium tracking-[0.1em] transition-colors duration-300 ${
-                            activeService === i ? "text-[#c9a96e]" : "text-[#444444]"
+                            activeService === i ? "text-[#222222]" : "text-[#444444]"
                           }`}
                         >
                           0{i + 1}
@@ -52,8 +52,8 @@ export default function ServicesSection() {
                         <span
                           className={`font-medium text-lg transition-colors duration-300 ${
                             activeService === i
-                              ? "text-[#f5f5f0]"
-                              : "text-[#888888] group-hover:text-[#f5f5f0]"
+                              ? "text-[#222222]"
+                              : "text-[#222222] group-hover:text-[#222222]"
                           }`}
                         >
                           {service.title}
@@ -63,8 +63,8 @@ export default function ServicesSection() {
                         size={18}
                         className={`transition-all duration-300 ${
                           activeService === i
-                            ? "text-[#c9a96e] translate-x-0 -translate-y-0"
-                            : "text-[#444444] group-hover:text-[#888888]"
+                            ? "text-[#222222] translate-x-0 -translate-y-0"
+                            : "text-[#444444] group-hover:text-[#222222]"
                         }`}
                       />
                     </div>
@@ -75,7 +75,7 @@ export default function ServicesSection() {
                           animate={{ height: "auto", opacity: 1 }}
                           exit={{ height: 0, opacity: 0 }}
                           transition={{ duration: 0.3 }}
-                          className="text-sm text-[#888888] mt-2 ml-9 overflow-hidden"
+                          className="text-sm text-[#222222] mt-2 ml-9 overflow-hidden"
                         >
                           {service.description}
                         </motion.p>
@@ -89,7 +89,7 @@ export default function ServicesSection() {
             <ScrollReveal delay={0.4} className="mt-10">
               <Link
                 href="/services"
-                className="inline-flex items-center gap-2 text-sm text-[#c9a96e] hover:text-[#e8d5a3] font-medium transition-colors duration-300 group"
+                className="inline-flex items-center gap-2 text-sm text-[#222222] hover:text-[#e8d5a3] font-medium transition-colors duration-300 group"
               >
                 View All Services
                 <ArrowUpRight
@@ -102,7 +102,7 @@ export default function ServicesSection() {
 
           {/* Right: Image Preview */}
           <div className="desktop:w-1/2 desktop:sticky desktop:top-24 desktop:self-start">
-            <div className="relative aspect-[4/3] desktop:aspect-[3/4] overflow-hidden bg-[#111111]">
+            <div className="relative aspect-[4/3] desktop:aspect-[3/4] overflow-hidden bg-[#f0f0f0]">
               <AnimatePresence mode="wait">
                 <motion.div
                   key={activeService}
@@ -133,14 +133,14 @@ export default function ServicesSection() {
                     exit={{ opacity: 0, y: -10 }}
                     transition={{ duration: 0.3, delay: 0.1 }}
                   >
-                    <p className="text-[#c9a96e] text-xs tracking-[0.15em] uppercase font-medium mb-2">
+                    <p className="text-[#222222] text-xs tracking-[0.15em] uppercase font-medium mb-2">
                       Deliverables
                     </p>
                     <div className="flex flex-wrap gap-2">
                       {SERVICES[activeService].items.slice(0, 4).map((item) => (
                         <span
                           key={item}
-                          className="px-3 py-1 bg-black/50 backdrop-blur-sm border border-white/10 text-xs text-[#f5f5f0]"
+                          className="px-3 py-1 bg-black/50 backdrop-blur-sm border border-white/10 text-xs text-[#222222]"
                         >
                           {item}
                         </span>
@@ -158,7 +158,7 @@ export default function ServicesSection() {
                     onClick={() => setActiveService(i)}
                     className={`w-1.5 h-1.5 rounded-full transition-all duration-300 ${
                       activeService === i
-                        ? "bg-[#c9a96e] h-6"
+                        ? "bg-[#0F3D91] h-6"
                         : "bg-white/30 hover:bg-white/60"
                     }`}
                     aria-label={`View ${SERVICES[i].title}`}

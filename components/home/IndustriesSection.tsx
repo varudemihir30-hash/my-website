@@ -32,17 +32,17 @@ const ICON_MAP: Record<string, React.ReactNode> = {
 
 export default function IndustriesSection() {
   return (
-    <section className="section-padding bg-[#111111]">
+    <section className="section-padding bg-[#f0f0f0]">
       <div className="container-main">
         <div className="flex flex-col desktop:flex-row gap-12 desktop:gap-20 items-start">
           {/* Left */}
           <div className="desktop:w-1/3 desktop:sticky desktop:top-28">
             <ScrollReveal>
               <SectionLabel>Industries Served</SectionLabel>
-              <h2 className="heading-section text-[#f5f5f0] mb-5 text-balance">
+              <h2 className="heading-section text-[#222222] mb-5 text-balance">
                 Built for Every AEC Vertical
               </h2>
-              <p className="body-large text-[#888888]">
+              <p className="body-large text-[#222222]">
                 We serve the full spectrum of Architecture, Engineering,
                 Construction, and Manufacturing sectors with specialized
                 expertise.
@@ -56,14 +56,14 @@ export default function IndustriesSection() {
               {INDUSTRIES.map((industry, i) => (
                 <ScrollReveal key={industry.label} delay={i * 0.06}>
                   <motion.div
-                    className="group p-5 border border-[#1e1e1e] hover:border-[#c9a96e]/40 bg-[#0d0d0d] hover:bg-[#131313] transition-all duration-400 cursor-default"
+                    className="group p-5 border border-[#1e1e1e] hover:border-[#0F3D91]/40 bg-[#ffffff] hover:bg-[#131313] transition-all duration-400 cursor-default"
                     whileHover={{ y: -3 }}
                     transition={{ duration: 0.3 }}
                   >
-                    <div className="text-[#555555] group-hover:text-[#c9a96e] transition-colors duration-300 mb-3">
+                    <div className="text-[#555555] group-hover:text-[#222222] transition-colors duration-300 mb-3">
                       {ICON_MAP[industry.icon]}
                     </div>
-                    <p className="text-[#aaaaaa] group-hover:text-[#f5f5f0] text-sm font-medium transition-colors duration-300">
+                    <p className="text-[#0a2d6e] group-hover:text-[#222222] text-sm font-medium transition-colors duration-300">
                       {industry.label}
                     </p>
                   </motion.div>

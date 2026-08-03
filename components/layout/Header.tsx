@@ -2,6 +2,7 @@
 
 import { useState, useEffect } from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { usePathname } from "next/navigation";
 import { motion, AnimatePresence } from "framer-motion";
 import { Menu, X } from "lucide-react";
@@ -34,7 +35,7 @@ export default function Header() {
         className={clsx(
           "fixed top-0 left-0 right-0 z-50 transition-all duration-500",
           isScrolled
-            ? "bg-[#0a0a0a]/95 backdrop-blur-md border-b border-[#222222]"
+            ? "bg-[#ffffff]/95 backdrop-blur-md border-b border-[#d0dff5]"
             : "bg-transparent"
         )}
         initial={{ y: -100, opacity: 0 }}
@@ -44,20 +45,15 @@ export default function Header() {
         <div className="container-main">
           <div className="flex items-center justify-between h-16 tablet:h-20">
             {/* Logo */}
-            <Link href="/" className="flex items-center gap-2 group">
-              <div className="flex items-center gap-1.5">
-                <div className="w-6 h-6 border border-[#c9a96e] rotate-45 flex items-center justify-center group-hover:bg-[#c9a96e] transition-colors duration-300">
-                  <div className="w-2 h-2 bg-[#c9a96e] group-hover:bg-[#0a0a0a] transition-colors duration-300" />
-                </div>
-                <div className="flex flex-col leading-none">
-                  <span className="text-[#f5f5f0] font-semibold text-sm tracking-wider">
-                    AS CAD
-                  </span>
-                  <span className="text-[#c9a96e] text-[9px] tracking-[0.25em] uppercase font-medium">
-                    Outsourcing
-                  </span>
-                </div>
-              </div>
+            <Link href="/" className="flex items-center group">
+              <Image
+                src="/logo.svg"
+                alt="AS CAD Outsourcing"
+                width={160}
+                height={80}
+                className="h-14 w-auto object-contain"
+                priority
+              />
             </Link>
 
             {/* Desktop Nav */}
@@ -69,8 +65,8 @@ export default function Header() {
                   className={clsx(
                     "link-underline text-sm font-medium transition-colors duration-300",
                     pathname === link.href
-                      ? "text-[#c9a96e]"
-                      : "text-[#aaaaaa] hover:text-[#f5f5f0]"
+                      ? "text-[#222222]"
+                      : "text-[#0a2d6e] hover:text-[#222222]"
                   )}
                 >
                   {link.label}
@@ -82,7 +78,7 @@ export default function Header() {
             <div className="hidden desktop:flex items-center gap-4">
               <Link
                 href="/contact"
-                className="px-5 py-2.5 text-sm font-medium bg-[#c9a96e] text-[#0a0a0a] hover:bg-[#e8d5a3] transition-colors duration-300"
+                className="px-5 py-2.5 text-sm font-medium bg-[#FF7A00] text-[#ffffff] hover:bg-[#e06900] transition-colors duration-300"
               >
                 Get a Quote
               </Link>
@@ -90,7 +86,7 @@ export default function Header() {
 
             {/* Mobile Toggle */}
             <button
-              className="desktop:hidden text-[#f5f5f0] p-1"
+              className="desktop:hidden text-[#222222] p-1"
               onClick={() => setMobileOpen(!mobileOpen)}
               aria-label="Toggle menu"
             >
@@ -104,7 +100,7 @@ export default function Header() {
       <AnimatePresence>
         {mobileOpen && (
           <motion.div
-            className="fixed inset-0 z-40 bg-[#0a0a0a] flex flex-col"
+            className="fixed inset-0 z-40 bg-[#ffffff] flex flex-col"
             initial={{ opacity: 0, x: "100%" }}
             animate={{ opacity: 1, x: 0 }}
             exit={{ opacity: 0, x: "100%" }}
@@ -122,10 +118,10 @@ export default function Header() {
                     <Link
                       href={link.href}
                       className={clsx(
-                        "block py-4 border-b border-[#222222] text-2xl font-semibold transition-colors duration-300",
+                        "block py-4 border-b border-[#d0dff5] text-2xl font-semibold transition-colors duration-300",
                         pathname === link.href
-                          ? "text-[#c9a96e]"
-                          : "text-[#f5f5f0] hover:text-[#c9a96e]"
+                          ? "text-[#222222]"
+                          : "text-[#222222] hover:text-[#222222]"
                       )}
                     >
                       {link.label}
@@ -141,7 +137,7 @@ export default function Header() {
               >
                 <Link
                   href="/contact"
-                  className="block w-full text-center py-4 bg-[#c9a96e] text-[#0a0a0a] font-semibold text-sm tracking-widest uppercase hover:bg-[#e8d5a3] transition-colors"
+                  className="block w-full text-center py-4 bg-[#FF7A00] text-[#ffffff] font-semibold text-sm tracking-widest uppercase hover:bg-[#e06900] transition-colors"
                 >
                   Get a Quote
                 </Link>

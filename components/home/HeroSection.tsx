@@ -43,10 +43,10 @@ export default function HeroSection() {
   return (
     <section
       ref={containerRef}
-      className="relative min-h-screen flex flex-col justify-end overflow-hidden bg-[#0a0a0a]"
+      className="relative min-h-screen flex flex-col justify-end overflow-hidden bg-[#ffffff]"
     >
       {/* Background gradient */}
-      <div className="absolute inset-0 bg-gradient-to-br from-[#0a0a0a] via-[#0d0d0d] to-[#111111]" />
+      <div className="absolute inset-0 bg-gradient-to-br from-[#ffffff] via-[#ffffff] to-[#f0f0f0]" />
 
       {/* Grid lines decoration */}
       <div className="absolute inset-0 opacity-[0.03]">
@@ -71,28 +71,28 @@ export default function HeroSection() {
           transition={{ duration: 0.8, delay: 0.3, ease: [0.4, 0, 0.2, 1] }}
           className="flex items-center gap-3 mb-8"
         >
-          <div className="w-10 h-px bg-[#c9a96e]" />
-          <span className="text-xs font-medium tracking-[0.25em] uppercase text-[#c9a96e]">
+          <div className="w-10 h-px bg-[#0F3D91]" />
+          <span className="text-xs font-medium tracking-[0.25em] uppercase text-[#222222]">
             B2B CAD Outsourcing Partner
           </span>
         </motion.div>
 
         <div className="max-w-5xl">
           <motion.h1
-            className="font-semibold text-[#f5f5f0] leading-[0.92] tracking-tight mb-8"
+            className="font-semibold text-[#222222] leading-[0.92] tracking-tight mb-8"
             style={{ fontSize: "clamp(3rem, 5.5vw + 1rem, 7.5rem)" }}
             initial={{ opacity: 0, y: 50 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 1, delay: 0.4, ease: [0.4, 0, 0.2, 1] }}
           >
             <span className="block">The Precision</span>
-            <span className="block text-[#c9a96e]">of Engineering</span>
+            <span className="block text-[#222222]">of Engineering</span>
             <span className="block">&amp; The Art of</span>
             <span className="block">Design</span>
           </motion.h1>
 
           <motion.p
-            className="text-[#aaaaaa] max-w-xl leading-relaxed mb-10"
+            className="text-[#0a2d6e] max-w-xl leading-relaxed mb-10"
             style={{ fontSize: "clamp(1rem, 1vw + 0.25rem, 1.2rem)" }}
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
@@ -111,7 +111,7 @@ export default function HeroSection() {
           >
             <Link
               href="/contact"
-              className="inline-flex items-center gap-3 px-8 py-4 bg-[#c9a96e] text-[#0a0a0a] font-semibold text-sm tracking-wide hover:bg-[#e8d5a3] transition-all duration-300 group"
+              className="inline-flex items-center gap-3 px-8 py-4 bg-[#FF7A00] text-[#ffffff] font-semibold text-sm tracking-wide hover:bg-[#e06900] transition-all duration-300 group"
             >
               Start a Project
               <ArrowRight
@@ -121,7 +121,7 @@ export default function HeroSection() {
             </Link>
             <Link
               href="/services"
-              className="inline-flex items-center gap-3 px-8 py-4 border border-[#333333] text-[#f5f5f0] font-medium text-sm hover:border-[#c9a96e] hover:text-[#c9a96e] transition-all duration-300"
+              className="inline-flex items-center gap-3 px-8 py-4 border border-[#b8cef0] text-[#222222] font-medium text-sm hover:border-[#0F3D91] hover:text-[#222222] transition-all duration-300"
             >
               Explore Services
             </Link>
@@ -141,7 +141,7 @@ export default function HeroSection() {
             <Link
               key={card.label}
               href={card.href}
-              className="group relative overflow-hidden aspect-[4/3] mobile:aspect-[3/4] desktop:aspect-[4/3] bg-[#111111]"
+              className="group relative overflow-hidden aspect-[4/3] mobile:aspect-[3/4] desktop:aspect-[4/3] bg-[#f0f0f0]"
             >
               <Image
                 src={card.image}
@@ -152,10 +152,10 @@ export default function HeroSection() {
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent" />
               <div className="absolute bottom-0 left-0 right-0 p-5">
-                <p className="text-[#c9a96e] text-xs tracking-[0.15em] uppercase font-medium mb-1">
+                <p className="text-[#222222] text-xs tracking-[0.15em] uppercase font-medium mb-1">
                   {card.sublabel}
                 </p>
-                <h3 className="text-[#f5f5f0] font-semibold text-lg">
+                <h3 className="text-[#222222] font-semibold text-lg">
                   {card.label}
                 </h3>
               </div>

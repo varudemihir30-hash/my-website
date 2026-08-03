@@ -32,13 +32,13 @@ export default function Button({
 
   const variants = {
     primary:
-      "bg-[#c9a96e] text-[#0a0a0a] hover:bg-[#e8d5a3] rounded-none",
+      "bg-[#FF7A00] text-[#ffffff] hover:bg-[#e06900] rounded-none",
     secondary:
-      "bg-[#f5f5f0] text-[#0a0a0a] hover:bg-white rounded-none",
+      "bg-[#FF7A00] text-[#ffffff] hover:bg-white rounded-none",
     outline:
-      "border border-[#c9a96e] text-[#c9a96e] hover:bg-[#c9a96e] hover:text-[#0a0a0a] rounded-none",
+      "border border-[#0F3D91] text-[#222222] hover:bg-[#0F3D91] hover:text-[#ffffff] rounded-none",
     ghost:
-      "text-[#f5f5f0] hover:text-[#c9a96e] border-b border-transparent hover:border-[#c9a96e] rounded-none px-0",
+      "text-[#222222] hover:text-[#222222] border-b border-transparent hover:border-[#0F3D91] rounded-none px-0",
   };
 
   const sizes = {

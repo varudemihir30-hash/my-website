@@ -7,17 +7,17 @@ export const metadata: Metadata = {
 
 export default function PrivacyPage() {
   return (
-    <section className="pt-40 pb-20 tablet:pt-48 bg-[#0a0a0a]">
+    <section className="pt-40 pb-20 tablet:pt-48 bg-[#ffffff]">
       <div className="container-main max-w-3xl">
         <h1
-          className="text-[#f5f5f0] font-semibold leading-tight mb-3"
+          className="text-[#222222] font-semibold leading-tight mb-3"
           style={{ fontSize: "clamp(2rem, 3vw + 0.5rem, 3.5rem)" }}
         >
           Privacy Policy
         </h1>
         <p className="text-[#555555] text-sm mb-12">Last updated: January 2025</p>
 
-        <div className="space-y-10 text-[#888888] leading-relaxed">
+        <div className="space-y-10 text-[#222222] leading-relaxed">
           {[
             {
               title: "Information We Collect",
@@ -40,8 +40,8 @@ export default function PrivacyPage() {
               body: "If you have questions about this Privacy Policy, please contact us at info@ascadoutsourcing.com.",
             },
           ].map((section) => (
-            <div key={section.title} className="border-b border-[#1a1a1a] pb-10">
-              <h2 className="text-[#f5f5f0] font-semibold text-lg mb-4">
+            <div key={section.title} className="border-b border-[#e8e8e8] pb-10">
+              <h2 className="text-[#222222] font-semibold text-lg mb-4">
                 {section.title}
               </h2>
               <p>{section.body}</p>

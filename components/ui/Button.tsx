@@ -32,9 +32,9 @@ export default function Button({
 
   const variants = {
     primary:
-      "bg-[#FF7A00] text-[#ffffff] hover:bg-[#e06900] rounded-none",
+      "bg-[#984216] text-[#ffffff] hover:bg-[#7a3412] rounded-none",
     secondary:
-      "bg-[#FF7A00] text-[#ffffff] hover:bg-white rounded-none",
+      "bg-[#984216] text-[#ffffff] hover:bg-white rounded-none",
     outline:
       "border border-[#0F3D91] text-[#222222] hover:bg-[#0F3D91] hover:text-[#ffffff] rounded-none",
     ghost:

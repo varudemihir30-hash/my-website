@@ -102,7 +102,7 @@ export default function PortfolioPageContent() {
                 onClick={() => setActiveFilter(cat)}
                 className={`px-5 py-2.5 text-sm font-medium transition-all duration-300 ${
                   activeFilter === cat
-                    ? "bg-[#FF7A00] text-[#ffffff]"
+                    ? "bg-[#984216] text-[#ffffff]"
                     : "border border-[#d0dff5] text-[#222222] hover:border-[#0F3D91]/40 hover:text-[#222222]"
                 }`}
               >
@@ -130,13 +130,13 @@ export default function PortfolioPageContent() {
                 >
                   <Link
                     href={`/portfolio/${item.id}`}
-                    className="group block relative overflow-hidden bg-[#f0f0f0] aspect-[4/3]"
+                    className="group block relative overflow-hidden bg-[#ffffff] border border-[#eeeeee] aspect-[4/3]"
                   >
                     <Image
                       src={item.image}
                       alt={item.title}
                       fill
-                      className="object-cover opacity-75 group-hover:opacity-100 group-hover:scale-105 transition-all duration-700"
+                      className="object-contain group-hover:scale-102 transition-all duration-700"
                       sizes="(max-width: 480px) 100vw, (max-width: 992px) 50vw, 33vw"
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/10 to-transparent" />
@@ -154,7 +154,7 @@ export default function PortfolioPageContent() {
                     </div>
 
                     {/* Arrow */}
-                    <div className="absolute top-4 right-4 w-8 h-8 bg-[#FF7A00] text-[#ffffff] flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-300 -translate-y-2 group-hover:translate-y-0">
+                    <div className="absolute top-4 right-4 w-8 h-8 bg-[#984216] text-[#ffffff] flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-300 -translate-y-2 group-hover:translate-y-0">
                       <ArrowUpRight size={14} />
                     </div>
 

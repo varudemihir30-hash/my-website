@@ -78,7 +78,7 @@ export default function ServicesPageContent() {
                       />
                       <div className="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent" />
                       <div className="absolute top-4 left-4">
-                        <span className="px-3 py-1.5 bg-[#FF7A00] text-[#ffffff] text-xs font-semibold tracking-wider uppercase">
+                        <span className="px-3 py-1.5 bg-[#984216] text-[#ffffff] text-xs font-semibold tracking-wider uppercase">
                           0{i + 1}
                         </span>
                       </div>

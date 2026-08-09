@@ -78,7 +78,7 @@ export default function Header() {
             <div className="hidden desktop:flex items-center gap-4">
               <Link
                 href="/contact"
-                className="px-5 py-2.5 text-sm font-medium bg-[#FF7A00] text-[#ffffff] hover:bg-[#e06900] transition-colors duration-300"
+                className="px-5 py-2.5 text-sm font-medium bg-[#984216] text-[#ffffff] hover:bg-[#7a3412] transition-colors duration-300"
               >
                 Get a Quote
               </Link>
@@ -137,7 +137,7 @@ export default function Header() {
               >
                 <Link
                   href="/contact"
-                  className="block w-full text-center py-4 bg-[#FF7A00] text-[#ffffff] font-semibold text-sm tracking-widest uppercase hover:bg-[#e06900] transition-colors"
+                  className="block w-full text-center py-4 bg-[#984216] text-[#ffffff] font-semibold text-sm tracking-widest uppercase hover:bg-[#7a3412] transition-colors"
                 >
                   Get a Quote
                 </Link>

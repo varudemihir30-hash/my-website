@@ -6,7 +6,7 @@ import AnimatedCounter from "@/components/ui/AnimatedCounter";
 
 export default function StatsSection() {
   return (
-    <section className="bg-[#0F3D91] py-14 tablet:py-16">
+    <section className="bg-[#984216] py-14 tablet:py-16">
       <div className="container-main">
         <div className="grid grid-cols-2 desktop:grid-cols-4 gap-8 tablet:gap-12">
           {COMPANY.stats.map((stat, i) => (

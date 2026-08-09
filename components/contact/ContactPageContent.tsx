@@ -310,7 +310,7 @@ export default function ContactPageContent() {
                       <motion.button
                         type="submit"
                         disabled={loading}
-                        className="w-full flex items-center justify-center gap-3 py-4 bg-[#FF7A00] text-[#ffffff] font-semibold text-sm tracking-wide hover:bg-[#e06900] transition-colors duration-300 disabled:opacity-70 group"
+                        className="w-full flex items-center justify-center gap-3 py-4 bg-[#984216] text-[#ffffff] font-semibold text-sm tracking-wide hover:bg-[#7a3412] transition-colors duration-300 disabled:opacity-70 group"
                         whileHover={{ scale: 1.01 }}
                         whileTap={{ scale: 0.99 }}
                       >

@@ -19,7 +19,7 @@ export default function NotFound() {
         </p>
         <Link
           href="/"
-          className="inline-flex items-center gap-3 px-8 py-4 bg-[#FF7A00] text-[#ffffff] font-semibold text-sm hover:bg-[#e8d5a3] transition-colors duration-300 group"
+          className="inline-flex items-center gap-3 px-8 py-4 bg-[#984216] text-[#ffffff] font-semibold text-sm hover:bg-[#e8d5a3] transition-colors duration-300 group"
         >
           <ArrowLeft
             size={16}

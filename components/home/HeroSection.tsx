@@ -10,23 +10,20 @@ const CATEGORY_CARDS = [
   {
     label: "Architectural",
     sublabel: "CAD & BIM",
-    image:
-      "https://images.unsplash.com/photo-1486325212027-8081e485255e?w=600&q=80",
+    image: "/portfolio-1.png",
     href: "/services#architectural",
   },
   {
     label: "Structural",
     sublabel: "Drafting & Steel",
-    image:
-      "https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=600&q=80",
+    image: "/portfolio-2.png",
     href: "/services#structural",
   },
   {
-    label: "MEP",
-    sublabel: "Mechanical, Electrical, Plumbing",
-    image:
-      "https://images.unsplash.com/photo-1621905251918-48416bd8575a?w=600&q=80",
-    href: "/services#mep",
+    label: "Rendering",
+    sublabel: "3D Visualization & Design",
+    image: "/portfolio-3.png",
+    href: "/services#rendering",
   },
 ];
 
@@ -111,7 +108,7 @@ export default function HeroSection() {
           >
             <Link
               href="/contact"
-              className="inline-flex items-center gap-3 px-8 py-4 bg-[#FF7A00] text-[#ffffff] font-semibold text-sm tracking-wide hover:bg-[#e06900] transition-all duration-300 group"
+              className="inline-flex items-center gap-3 px-8 py-4 bg-[#984216] text-[#ffffff] font-semibold text-sm tracking-wide hover:bg-[#7a3412] transition-all duration-300 group"
             >
               Start a Project
               <ArrowRight
@@ -141,21 +138,22 @@ export default function HeroSection() {
             <Link
               key={card.label}
               href={card.href}
-              className="group relative overflow-hidden aspect-[4/3] mobile:aspect-[3/4] desktop:aspect-[4/3] bg-[#f0f0f0]"
+              className="group relative overflow-hidden bg-[#f0f0f0] flex flex-col"
             >
-              <Image
-                src={card.image}
-                alt={card.label}
-                fill
-                className="object-cover opacity-50 group-hover:opacity-70 group-hover:scale-105 transition-all duration-700"
-                sizes="(max-width: 480px) 100vw, 33vw"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent" />
-              <div className="absolute bottom-0 left-0 right-0 p-5">
-                <p className="text-[#222222] text-xs tracking-[0.15em] uppercase font-medium mb-1">
+              <div className="relative w-full" style={{ minHeight: "320px" }}>
+                <Image
+                  src={card.image}
+                  alt={card.label}
+                  fill
+                  className="object-contain group-hover:scale-105 transition-all duration-700"
+                  sizes="(max-width: 480px) 100vw, 33vw"
+                />
+              </div>
+              <div className="bg-[#984216] px-5 py-4">
+                <p className="text-[#ffffff]/70 text-xs tracking-[0.15em] uppercase font-medium mb-1">
                   {card.sublabel}
                 </p>
-                <h3 className="text-[#222222] font-semibold text-lg">
+                <h3 className="text-[#ffffff] font-semibold text-lg">
                   {card.label}
                 </h3>
               </div>
